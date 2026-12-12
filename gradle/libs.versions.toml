@@ -44,7 +44,7 @@ android-jdk-desugar = { module = "com.android.tools:desugar_jdk_libs", version =
 
 kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
 
-ktlint-rules-compose = { module = "io.nlopez.compose.rules:ktlint", version = "0.4.27" }
+ktlint-rules-compose = { module = "io.nlopez.compose.rules:ktlint", version = "0.7.0" }
 
 [bundles]
 androidx = ["androidx-core-ktx", "androidx-appcompat", "androidx-core-splashscreen", "androidx-activity-compose"]
